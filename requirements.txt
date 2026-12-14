@@ -1,0 +1,6 @@
+pymupdf
+langchain-text-splitters
+google-genai
+chromadb
+python-dotenv
+streamlit
