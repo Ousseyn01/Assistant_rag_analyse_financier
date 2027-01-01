@@ -1,6 +1,6 @@
 pymupdf
 langchain-text-splitters
 google-genai
-chromadb
+chromadb==1.5.9
 python-dotenv
 streamlit

@@ -9,7 +9,9 @@ from google import genai
 from google.genai import types
 
 CHUNKS_FILE = Path("outputs/chunks.json")
-CHROMA_DIR = "chroma_db"                
+#CHROMA_DIR = "chroma_db"                
+ROOT_DIR = Path(__file__).resolve().parent.parent   # racine du projet
+CHROMA_DIR = str(ROOT_DIR / "chroma_db")            # chemin de la base, quel que soit le dossier de lancement
 COLLECTION_NAME = "rapports_cac40"
 EMBEDDING_MODEL = "gemini-embedding-2"
 EMBEDDING_DIM = 768                     # taille des vecteurs (3072 par défaut, 768 suffit ici)
